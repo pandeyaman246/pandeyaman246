@@ -4,59 +4,94 @@
 
 I build scalable enterprise software systems, industrial dashboards, automation tools, and analytics platforms.
 
+> Most of my production work is private/confidential, so my public GitHub focuses on showcase architectures, engineering demos, and production-style implementations.
+
 ---
 
 ## 🚀 Core Expertise
 
-- Full-Stack Development
-- Enterprise Dashboards
-- Data Analytics
-- Excel Automation
-- FastAPI & Node.js APIs
-- React Admin Systems
-- Manufacturing MIS Platforms
-- File Management Systems
-- KPI & Reporting Systems
-- Industrial Data Visualization
+* Full-Stack Development
+* Enterprise Dashboards
+* Data Analytics & Visualization
+* Excel Automation
+* React + FastAPI Systems
+* Manufacturing MIS Platforms
+* KPI & Reporting Systems
+* Enterprise File Management Systems
+* Automation Workflows
+* Industrial Data Processing
 
 ---
 
 ## 🛠 Tech Stack
 
 ### Frontend
-React.js • Next.js • Tailwind CSS • JavaScript • HTML • CSS
+
+React.js • Next.js • JavaScript • Tailwind CSS • HTML • CSS
 
 ### Backend
+
 Python • FastAPI • Node.js • Express.js
 
 ### Database
+
 PostgreSQL • MongoDB • MySQL
 
 ### Data & Analytics
+
 Power BI • Excel VBA • Pandas • NumPy • KPI Dashboards
 
 ### DevOps & Tools
-Docker • Git • GitHub • REST APIs
+
+Docker • Git • GitHub • REST APIs • Linux
 
 ---
 
 ## 🔥 Featured Projects
 
 ### 📊 Battery Analytics Platform
-Enterprise analytics system for battery defect analysis, KPI tracking, MIS integration, and reporting.
+
+Enterprise analytics system for battery defect analysis, KPI tracking, MIS integration, and industrial reporting dashboards.
 
 ### 🗂 Enterprise File Management System
-Secure internal file management platform with role-based access, preview system, audit logs, and storage optimization.
+
+Secure internal document management platform with role-based access, audit logs, preview systems, and storage optimization.
 
 ### 📈 Manufacturing MIS Dashboard
-Industrial analytics dashboard for tracking defects, production insights, and operational KPIs.
 
-### 🤖 Automation & Excel Processing System
-Excel automation workflows for industrial data processing and report generation.
+Industrial analytics dashboard for operational insights, defect tracking, production monitoring, and reporting automation.
+
+### 🤖 Automation & Reporting Engine
+
+Automation workflows for Excel processing, reporting pipelines, dashboard generation, and industrial data transformation.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pandeyaman246&show_icons=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pandeyaman246&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pandeyaman246&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=pandeyaman246&theme=tokyonight&hide_border=true" width="60%" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+* GitHub: https://github.com/pandeyaman246
+* LinkedIn: https://linkedin.com/in/aman-pandey-ai
+
+---
+
+## 📌 Current Focus
+
+* Enterprise-grade dashboard systems
+* Industrial analytics platforms
+* Automation engineering
+* Scalable backend architectures
+* Production-ready React + FastAPI applications
+* Data-driven business solutions
