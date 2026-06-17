@@ -67,18 +67,6 @@ Automation workflows for Excel processing, reporting pipelines, dashboard genera
 
 ---
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pandeyaman246&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pandeyaman246&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pandeyaman246&theme=tokyonight&hide_border=true" width="60%" />
-</p>
-
----
 ## 🌐 Connect With Me
 
 * GitHub: https://github.com/pandeyaman246
